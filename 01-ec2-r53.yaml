@@ -32,8 +32,8 @@
 
   - name: print public_ip
     ansible.builtin.debug: 
-       msg: "{{ item.instances[0].public_ip_address }}"
-       loop: "{{ ec2_output.results }}"    
+      msg: "{{ item.instances[0].public_ip_address }}"
+      loop: "{{ ec2_output.results }}"    
 
   - name: print private_ip
     ansible.builtin.debug: 
