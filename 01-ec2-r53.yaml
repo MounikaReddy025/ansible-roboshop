@@ -8,6 +8,10 @@
     domain_name: "mouni86s.fun"
     instances:
     - mongodb
+    - redis
+    - mysql
+    - rabbitmq
+    
     # we can pass instances through command line using -e
     # instances: 
     # - mongodb
