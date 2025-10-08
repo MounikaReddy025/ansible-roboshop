@@ -6,6 +6,8 @@
     sg_id: sg-01ba20ec749c1a0dc # replace with your SG ID
     zone_id: "Z00504622LO4Y0MR1CDDC" # replace with your ID
     domain_name: "mouni86s.fun"
+    instances:
+    - mongodb
     # we can pass instances through command line using -e
     # instances: 
     # - mongodb
