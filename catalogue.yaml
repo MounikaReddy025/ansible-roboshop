@@ -50,8 +50,7 @@
   - name: install dependencies
     community.general.npm:
       path: /app
-      remote_src: yes
-
+      
   - name: copy catalogue service
     ansible.builtin.copy:
       src: catalogue.service
